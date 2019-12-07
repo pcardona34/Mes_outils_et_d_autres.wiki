@@ -8,6 +8,12 @@ Un récit interactif est une histoire dans laquelle le lecteur peut effectuer de
 + Langue : anglais
 + URL : <http://textadventures.co.uk/squiffy>
 
+## ActiveLit
+
+Permet de créer un espace pédagogique pour ses élèves et de leur faire écrire un récit ou jeu interactif au moyen de Quest.
+
++ URL : <http://activelit.com/>
+
 ## Twine
 
 Il existe une version en ligne.
