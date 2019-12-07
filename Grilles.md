@@ -12,13 +12,22 @@ On distingue les **grilles à imprimer** et les **grilles interactives**.
 
 ### Générateur de mots fléchés
 
+Ce outil permet de saisir les données de la grille et d'obtenir celle-ci sous forme de fichier PDF, prêt à imprimer.
+
 + URL : <http://my2lbox.com/fr/generateur-mots-fleches-croises>
 + Auteur : Thomas Besset
 
-### Générateur de grille interactive JCrux
+## Générateur de grille interactive
 
-+ URL :
+### JCrux
+
+Permet de saisir les données, de choisir la disposition de la grille et de générer le fichier de données à utiliser avec l'interpréteur de le grille. L'exercice qui en résulte doit être publié sur votre site Web.
+
++ URL : <http://pcardona34.github.io/jcrux/>
 + Auteur : Patrick Cardona
-+ Code source : 
-+ Exemples de grilles : 
++ Code source : https://github.com/pcardona34/jcrux/
++ Exemple de grille publiée : http://pcardona34.github.io/grille/grille.html
 
+### Autres outils
+
++ On peut aussi créer une grille interactive au moyen du générateur proposé sur le site [LearningApp](https://learningapps.org/createApp.php).
