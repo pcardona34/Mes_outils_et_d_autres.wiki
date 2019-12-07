@@ -11,3 +11,7 @@ C'est une adaptation de l'application *ComicGen* avec des vignettes de personnag
 Permet d'éditer textes et personnages-bâtons...
 
 + URL : <http://cmx.io/edit/>
+
+## Cartoon Story Maker
+
+URL : <https://www.education.vic.gov.au/languagesonline/games/cartoon/index.htm>
