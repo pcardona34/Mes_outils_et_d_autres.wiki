@@ -21,7 +21,7 @@ Ce outil permet de saisir les données de la grille et d'obtenir celle-ci sous f
 
 ### Générateur de grille interactive *JCrux*
 
-Permet de saisir les données, de choisir la disposition de la grille et de générer le fichier de données à utiliser avec l'interpréteur de le grille. L'exercice qui en résulte doit être publié sur votre site Web.
+Permet de saisir les données, de choisir la disposition de la grille et de générer le fichier de données à utiliser avec l'interpréteur de la grille. L'exercice qui en résulte doit être publié sur votre site Web.
 
 + URL : <http://pcardona34.github.io/jcrux/>
 + Auteur : Patrick Cardona
