@@ -1,0 +1,11 @@
+# Récit interactif
+
+Un récit interactif est une histoire dans laquelle le lecteur peut effectuer des choix. On peut envisager de créer ce type de récit au moyen d'un wiki ou d'applications plus spécialisées et qui permettent de créer de véritables jeux.
+
+## Squiffy
+
++ Auteurs : ce sont aussi les créateurs de [Quest](http://textadventures.co.uk/quest), un célèbre générateur de jeux.
++ Langue : anglais
++ URL : <http://textadventures.co.uk/squiffy>
+
+## 
