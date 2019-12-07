@@ -10,7 +10,7 @@ Un récit interactif est une histoire dans laquelle le lecteur peut effectuer de
 
 ## ActiveLit
 
-Permet de créer un espace pédagogique pour ses élèves et de leur faire écrire un récit ou jeu interactif au moyen de Quest.
+Permet de créer un espace pédagogique pour ses élèves et de leur faire écrire un récit ou jeu interactif au moyen de [Quest](http://textadventures.co.uk/quest). Il est possible de choisir la langue, notamment le français.
 
 + URL : <http://activelit.com/>
 
