@@ -24,4 +24,4 @@ Divers générateurs d'exercices créés par Luc de Droogh.
 
 Site généraliste permettant de créer divers exercices.
 
-+ URL : <learningapps.org>
++ URL : <https://learningapps.org>
