@@ -13,3 +13,5 @@ Un récit interactif est une histoire dans laquelle le lecteur peut effectuer de
 Il existe une version en ligne.
 
 URL : <https://twinery.org/2/#!/stories>
+
+Mais elle présente un bogue : cf. <https://github.com/klembot/twinejs/issues/625>
