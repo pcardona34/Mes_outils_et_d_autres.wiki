@@ -13,9 +13,17 @@ Editeur, outil de présentation...
 + URL : <https://ricwtk.github.io/markee/>
 + Source : <https://github.com/ricwtk/markee>
 
+## Marp
+
++ URL : <https://web.marp.app/>
+
 ## Tableaux en Markdown
 
 + URL : <https://www.tablesgenerator.com/markdown_tables>
+
+## EMOJIS
+
++ URL : <https://fsymbols.com/fr/emoji/>
 
 # Conversion ou exportation
 
