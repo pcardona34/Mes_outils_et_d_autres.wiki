@@ -20,6 +20,11 @@ Divers générateurs d'exercices créés par Luc de Droogh.
 + **PeLMeL** (mise en ordre de lettres, de mots, de phrases...) : <http://ldd-soft.be/PeLMeL-Generateur.php>
 + TeXTCLiC (texte à corriger) : <http://ldd-soft.be/TextCliC-Generateur.php>
 
+## Quizinière
+
++ Auteur : réseau Canopé
++ URL : <https://www.quiziniere.com/>
+
 ## LearningApps
 
 Site généraliste permettant de créer divers exercices.
