@@ -11,6 +11,7 @@ Permet l'aperçu, la sauvegarde et l'export
 Editeur, outil de présentation...
 
 + URL : <https://ricwtk.github.io/markee/>
++ Source : <https://github.com/ricwtk/markee>
 
 ## Tableaux en Markdown
 
