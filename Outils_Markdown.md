@@ -17,9 +17,14 @@ Editeur, outil de présentation...
 
 + URL : <https://www.tablesgenerator.com/markdown_tables>
 
-# Exportation vers le format PDF
+# Conversion ou exportation
 
 ## MD2PDF
 
 + URL : <https://md2pdf.netlify.com/>
+
+## Conversion de PDF vers MD
+
++ URL : <https://pdf2md.morethan.io/>
+
 
