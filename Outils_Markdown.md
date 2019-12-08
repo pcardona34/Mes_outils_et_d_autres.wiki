@@ -1,10 +1,20 @@
-# Editeurs, outils de présentation...
+# Editeurs
 
 ## Dillinger
 
 Permet l'aperçu, la sauvegarde et l'export
 
 + URL : <https://dillinger.io/>
+
+## StackEdit
+
++ URL : <https://stackedit.io/app>
+
+## Markdown-editor
+
++ URL : <https://jbt.github.io/markdown-editor/>
+
+# Edition et Présentation
 
 ## Markee
 
