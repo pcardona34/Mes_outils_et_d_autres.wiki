@@ -18,7 +18,9 @@ Divers générateurs d'exercices créés par Luc de Droogh.
 + **LiSMeL** (texte avec listes déroulantes) : <http://ldd-soft.be/LiSMeL-Generateur.php>
 + **MatchMix** (exercice associatif) : <http://ldd-soft.be/MatchMix-Generateur.php>
 + **PeLMeL** (mise en ordre de lettres, de mots, de phrases...) : <http://ldd-soft.be/PeLMeL-Generateur.php>
-+ TeXTCLiC (texte à corriger) : <http://ldd-soft.be/TextCliC-Generateur.php>
++ **TeXTCLiC** (texte à corriger) : <http://ldd-soft.be/TextCliC-Generateur.php>
+
++ Téléchargement des exerciseurs : <http://www.ldd-soft.be/exerciseurs.php>
 
 ## Quizinière
 
