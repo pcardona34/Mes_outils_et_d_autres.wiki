@@ -13,7 +13,7 @@ Afin de permettre une impression éventuelle, la carte peut aussi être importé
 
 ### Versions adaptées en ligne
 
-+ En couleur : <https://github.com/pcardona34/text2mindmap_FR>
++ En couleur : <https://pcardona34.github.io/text2mindmap_FR/index.html>
 + En noir & blanc : <https://pcardona34.github.io/text2mindmap_FR_NB/index.html>
 
 ## Framindmap
