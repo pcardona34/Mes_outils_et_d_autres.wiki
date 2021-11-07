@@ -9,17 +9,11 @@ Mais les essais réalisés avec le synthèse vocale ont été peu concluants, c'
 
 Il est plus simple à mettre en œuvre puisque l'on fournit le texte de départ, la consigne de réécriture et le texte transformé attendu. L'exerciseur compare le texte saisi avec le texte attendu et propose une correction.
 
-## JDicto (caduc)
-
-C'était le générateur de dictée ou de réécriture. Une nouvelle version est en cours de développement.
+## JDicto (caduc) a été remplacé par ejDicto
 
 ### Le générateur
 
-Permettait de créer le fichier de données pour l'exerciseur de dictée ou de réécriture.
-
-+ Auteur : Patrick Cardona
-+ URL : <http://pcardona34.github.io/jdicto/>
-+ Source : <https://github.com/pcardona34/jdicto>
+Ce générateur (caduc) permettait de créer le fichier de données pour l'exerciseur de dictée ou de réécriture. Une nouvelle version est en cours de développement : voir <https://github.com/pcardona34/generateur_json>
 
 ### L'exerciseur de dictée
 
