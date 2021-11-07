@@ -16,8 +16,6 @@ Permet de créer un espace pédagogique pour ses élèves et de leur faire écri
 
 ## Twine
 
-Il existe une version en ligne.
+Il existe une version en ligne :
 
-URL : <https://twinery.org/2/#!/stories>
-
-Mais elle présente un bogue : cf. <https://github.com/klembot/twinejs/issues/625>
++ URL : <https://twinery.org/2/#!/stories>
