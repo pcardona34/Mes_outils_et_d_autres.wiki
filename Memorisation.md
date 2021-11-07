@@ -4,7 +4,9 @@
 
 ## ejMemor
 
-C'est une version simplifiée du principe des cartes de mémorisation (le temps passé n'est pas pris en compte, par exemple). Le [générateur de fichier JSON](https://github.com/pcardona34/generateur_json) permet de créer une série de cartes à mémoriser dans un fichier de données. Le nouvel [exerciseur ejMemor](https://github.com/pcardona34/ejmemor/) permet d'afficher cette série : voir une [démo](https://pcardona34.github.io/ejmemor/).
+C'est la nouvelle version simplifiée du principe des cartes de mémorisation (le temps passé n'est pas pris en compte, par exemple). Cette version est notamment mieux  adaptée aux usages mobiles.
+
+Le **générateur de fichier JSON** permet de créer une série de cartes à mémoriser dans un fichier de données. Le nouvel **exerciseur ejMemor** permet d'afficher cette série.
 
 ### Générateur d'une série de cartes
 
@@ -12,9 +14,9 @@ C'est une version simplifiée du principe des cartes de mémorisation (le temps 
 + URL : <https://pcardona34.github.io/generateur_json>
 + Source : <https://github.com/pcardona34/generateur_json>
 
-### Exerciseur de mémorisation
+### Exerciseur de mémorisation ejMemor
 
 + Auteur : Patrick Cardona
-+ URL et code : <https://github.com/pcardona34/ejmemor/>
-+ Démo : <https://pcardona34.github.io/ejmemor>
++ URL de la démo : <https://pcardona34.github.io/ejmemor>
++ Source : <https://github.com/pcardona34/ejmemor/>
 
